@@ -1,9 +1,9 @@
 # Responsi Senior Project - Studi Kasus 1
 
-Nama : [NAMA]  
-NIU : [NIU]  
-Sesi : [SESI]  
-Secret String : [SECRET_STRING]
+Nama : [Faaid Sakhaa]  
+NIU : [539398]  
+Sesi : [Jumat, 11 Desember 2026]  
+Secret String : [a6e9ca609a3dbf2286857bdaf9a82c5bd8da8123d7070756302b6146b261a64920261211030103]
 
 ## Checklist Responsi
 
